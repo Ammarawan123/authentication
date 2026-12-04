@@ -1,0 +1,18 @@
+# Dependencies
+**/node_modules/
+
+# Build output
+/client/dist/
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/config.env
+**/config.env.*
+!**/config.env.example
+
+# Logs
+*.log
+npm-debug.log*
